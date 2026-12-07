@@ -12,7 +12,7 @@ Vui lòng đọc kỹ trước khi cài đặt, sử dụng hoặc cập nhật 
 ## 2. Bản miễn phí, quảng cáo và Premium
 - Bản miễn phí dùng đầy đủ các tính năng tải hiện có và có hiển thị quảng cáo: khi mở app, trước khi tải (tối đa 1 lần cho một lượt tải, kể cả khi dán nhiều link) và banner trong giao diện. Quảng cáo không làm giảm tốc độ tải.
 - Quảng cáo do doanh nghiệp tài trợ trực tiếp và được tác giả duyệt trước khi hiển thị. Video quảng cáo bỏ qua được sau tối đa 5 giây, ảnh quảng cáo đóng được ngay (theo Nghị định 342/2025/NĐ-CP). Bạn không bắt buộc phải bấm vào quảng cáo; bấm vào sẽ mở trang của nhà quảng cáo trên trình duyệt. Tác giả không chịu trách nhiệm về sản phẩm, dịch vụ của nhà quảng cáo.
-- Premium (49.000đ/tháng hoặc 399.000đ/năm, giá có thể thay đổi và luôn hiện rõ trước khi mua) loại bỏ toàn bộ quảng cáo trong Phần mềm. Premium không mở thêm hay giới hạn tính năng tải nào so với bản miễn phí.
+- Premium (24.500đ/tháng hoặc 199.500đ/năm, giá có thể thay đổi và luôn hiện rõ trước khi mua) loại bỏ toàn bộ quảng cáo trong Phần mềm. Premium không mở thêm hay giới hạn tính năng tải nào so với bản miễn phí.
 - Thanh toán bằng chuyển khoản ngân hàng qua mã VietQR. Premium chỉ được kích hoạt khi máy chủ nhận được xác nhận tiền đã vào tài khoản của tác giả (qua dịch vụ đối soát SePay) hoặc khi tác giả tự kiểm tra và duyệt. Ảnh chụp màn hình chuyển khoản không tự kích hoạt Premium.
 - Chuyển khoản không tự trừ tiền định kỳ: Premium không tự gia hạn. Phần mềm nhắc trước khi hết hạn; khi hết hạn, Phần mềm trở về bản miễn phí, không mất dữ liệu.
 - Một tài khoản Premium dùng được trên tối đa 3 máy. Bạn có thể gỡ máy cũ trong mục Tài khoản. Cài lại Phần mềm chỉ cần đăng nhập lại để khôi phục Premium.
@@ -84,7 +84,7 @@ Please read carefully before installing, using or updating Download Driver AI (t
 ## 2. Free version, ads and Premium
 - The free version includes all current download features and shows ads: when the app opens, before a download (at most once per download batch, even with many links) and a banner in the interface. Ads do not reduce download speed.
 - Ads are sold directly to businesses and approved by the author before they appear. Video ads can be skipped after at most 5 seconds and image ads can be closed immediately (Vietnam Decree 342/2025/ND-CP). You never have to click an ad; clicking opens the advertiser's page in your browser. The author is not responsible for advertisers' products or services.
-- Premium (49,000 VND/month or 399,000 VND/year; prices may change and are always shown before purchase) removes all ads from the Software. Premium does not unlock or restrict any download feature compared with the free version.
+- Premium (24,500 VND/month or 199,500 VND/year; prices may change and are always shown before purchase) removes all ads from the Software. Premium does not unlock or restrict any download feature compared with the free version.
 - Payment is by bank transfer using a VietQR code. Premium is activated only when the server receives confirmation that the money reached the author's account (via the SePay reconciliation service) or when the author checks and approves it manually. A screenshot of a transfer does not activate Premium.
 - Bank transfers are not recurring: Premium does not renew automatically. The Software reminds you before it expires; after it expires, the Software returns to the free version without losing any data.
 - One Premium account works on up to 3 computers. You can remove old computers in Account. After reinstalling, just sign in again to restore Premium.
