@@ -10,6 +10,8 @@ Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không 
 
 👉 **[Tải bản mới nhất](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/latest)** — chọn file `macOS.zip` (Mac) hoặc `Windows.zip` (Windows).
 
+📱 **Android (điện thoại, máy tính bảng):** [tải file `.apk` bản 1.0.0](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/android-v1.0.0) — mở file trên máy Android, cho phép *Cài ứng dụng không rõ nguồn* nếu được hỏi (Android 10 trở lên).
+
 Đã cài app rồi? App sẽ tự hiện thông báo ở góc màn hình khi có bản mới — bấm **Cập nhật ngay**.
 
 📘 Mới dùng lần đầu? Xem **[Hướng dẫn sử dụng](https://github.com/Thainguyen-dr/download-driver-ai-releases/blob/main/HUONG-DAN-SU-DUNG.md)** (trong app: nút ❓ ở góc trên).
