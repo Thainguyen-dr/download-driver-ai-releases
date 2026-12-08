@@ -30,7 +30,8 @@
 <tr><td><code>openid</code>, <code>email</code></td><td>Shows which Google account is signed in, so you upload to the right account.</td></tr>
 <tr><td><code>drive</code> (Google Drive)</td><td>Upload your files to the folder you choose; create folders; detect files that already exist (by comparing file size and MD5 checksum provided by Google) so the same file is not uploaded twice, within a folder or across your whole Drive; resume interrupted uploads; let you browse, search, rename, move and move to trash files in your Drive, and find duplicate files, only when you use those features.</td></tr>
 <tr><td><code>photoslibrary.appendonly</code></td><td>Upload your photos and videos to your Google Photos library and create albums that you name.</td></tr>
-<tr><td><code>photoslibrary.readonly.appcreateddata</code>, <code>photoslibrary.edit.appcreateddata</code></td><td>Read and update only the albums and items that the app itself created, to avoid uploading the same photo twice and to add photos to those albums.</td></tr>
+<tr><td><code>photoslibrary.readonly.appcreateddata</code></td><td>Read only the albums and items that the app itself created, to avoid uploading the same photo twice and to find those albums again.</td></tr>
+<tr><td><code>drive.readonly</code> (download tab)</td><td>Only when you choose to sign in through the app's own sign-in for the download tab: list and download the Drive folder you pick to your computer. Nothing in your Drive is changed with this permission.</td></tr>
 </table>
 <p>The app also has a “Google Photos albums” manager. It opens photos.google.com inside the app's own window, where you sign in on Google's own page. It lists your albums and, <b>only after you confirm</b>, deletes the albums you selected and moves their photos to Google Photos' trash (where Google keeps them for 60 days). This also runs only on your computer.</p>
 
@@ -79,7 +80,7 @@
 <ul>
   <li>App chạy <b>trên máy tính của bạn</b> và nói chuyện <b>trực tiếp</b> với Google. Dữ liệu Google Drive / Google Photos của bạn <b>không bao giờ được gửi về máy chủ của tác giả</b> hay bên thứ ba nào.</li>
   <li>Quyền <code>drive</code>: tải file lên thư mục bạn chọn, tạo thư mục, so kích thước + mã MD5 do Google cung cấp để không tải trùng (trong thư mục hoặc toàn bộ Drive), tải tiếp khi bị gián đoạn, và — khi bạn dùng mục Quản lý Drive — xem, tìm, đổi tên, chuyển, cho vào thùng rác và tìm file trùng.</li>
-  <li>Quyền Google Photos: tải ảnh/video lên thư viện của bạn, tạo album bạn đặt tên, và chỉ đọc/sửa album do app tạo ra (để không tải trùng).</li>
+  <li>Quyền Google Photos: tải ảnh/video lên thư viện của bạn, tạo album bạn đặt tên, và chỉ đọc album do app tạo ra (để không tải trùng). Quyền “chỉ đọc Drive” (drive.readonly) chỉ dùng khi bạn chọn cổng đăng nhập riêng của app ở tab tải về, để liệt kê và tải thư mục bạn chọn về máy.</li>
   <li>Mục “Album Google Photos” mở photos.google.com trong cửa sổ của app (bạn tự đăng nhập trên trang của Google), liệt kê album và chỉ xoá album bạn đã chọn sau khi bạn xác nhận (ảnh vào thùng rác Google Photos, giữ 60 ngày).</li>
   <li>Mã đăng nhập Google và lịch sử tải lên chỉ lưu trên máy bạn. Tác giả không nhận, không đọc, không bán, không dùng cho quảng cáo hay huấn luyện AI.</li>
   <li>Việc sử dụng và chuyển giao thông tin nhận từ API của Google tuân thủ <a href="https://developers.google.com/terms/api-services-user-data-policy">Chính sách dữ liệu người dùng của Google API</a>, bao gồm yêu cầu Sử dụng giới hạn (Limited Use).</li>
