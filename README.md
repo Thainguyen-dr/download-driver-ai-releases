@@ -4,7 +4,7 @@
 
 Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không sót file) · lấy ảnh được thả tim trong Google Photos · AI chạy trên máy tự tìm file RAW gốc.
 
-## ⬇️ Bản mới nhất: 2.1.1
+## ⬇️ Bản mới nhất: 2.1.2
 
 ⚖️ Trước khi tải và cài, vui lòng đọc **[Điều khoản sử dụng / Terms of Use](https://github.com/Thainguyen-dr/download-driver-ai-releases/blob/main/TERMS.md)**. Cài đặt, sử dụng hoặc cập nhật app nghĩa là bạn đồng ý với điều khoản này.
 
@@ -16,17 +16,18 @@ Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không 
 
 ## Các phiên bản
 
-### 🆕 2.1.1 — Ổn định hơn (2026-12-07)
+### 🆕 2.1.2 — Đăng nhập không bị nghẽn (2026-12-08)
+- Khi Google báo “quá giới hạn đăng nhập” (lỗi 403), bấm “Đăng nhập bằng cổng riêng của app” để vào ngay
+- Sửa lỗi ở mục Quản lý Drive (báo lỗi khi mở, tạo thư mục mới không chuyển vào)
+- Tải lên: 2 file giống hệt nhau trong cùng một lượt không còn báo lỗi — app tự bỏ qua file trùng
+- Giao diện tiếng Anh dịch đầy đủ hơn, kể cả các hộp thoại
+- [Tải bản 2.1.2](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.1.2)
+
+### 2.1.1 — Ổn định hơn (2026-12-07)
 - Sửa lỗi và cải thiện độ ổn định
 - Hiển thị số ngày còn lại của gói (bản Premium)
 - Quản lý album Google Photos chính xác và nhanh hơn (bản Premium)
 - [Tải bản 2.1.1](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.1.1)
-
-### 2.1.0 — Luôn dùng bản mới nhất (2026-12-07)
-- Khi có bản mới quan trọng, app tự tải và cài đặt (chờ lượt tải đang chạy xong) — bản cũ sẽ không dùng tiếp được
-- App tự kiểm tra bản mới mỗi 6 giờ, kể cả khi mở app cả ngày
-- Sửa lỗi nhỏ khi lưu tiến độ cùng lúc
-- [Tải bản 2.1.0](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.1.0)
 
 ## Cài đặt
 - **Mac**: mở file .dmg, kéo app vào Applications. Lần đầu: Cài đặt hệ thống → Quyền riêng tư & Bảo mật → *Vẫn mở*.
