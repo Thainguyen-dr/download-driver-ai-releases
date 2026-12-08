@@ -4,7 +4,7 @@
 
 Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không sót file) · lấy ảnh được thả tim trong Google Photos · AI chạy trên máy tự tìm file RAW gốc.
 
-## ⬇️ Bản mới nhất: 2.1.3
+## ⬇️ Bản mới nhất: 2.2.0
 
 ⚖️ Trước khi tải và cài, vui lòng đọc **[Điều khoản sử dụng / Terms of Use](https://github.com/Thainguyen-dr/download-driver-ai-releases/blob/main/TERMS.md)**. Cài đặt, sử dụng hoặc cập nhật app nghĩa là bạn đồng ý với điều khoản này.
 
@@ -18,20 +18,19 @@ Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không 
 
 ## Các phiên bản
 
-### 🆕 2.1.3 — Tạm dừng rồi tải tiếp (2026-12-08)
+### 🆕 2.2.0 — Chia sẻ link & chọn file tải lên (2026-12-08)
+- Tải lên xong: bấm vào đường dẫn để mở thư mục trên Drive, nút 🔗 Sao chép link để gửi khách ngay
+- Nút 👥 Chia sẻ: xem ai đang mở được link, bật “Cho mọi người có link xem” chỉ với một lần bấm
+- Chọn thư mục để tải lên → bấm ☑ Chọn file để tick từng file muốn tải (lọc ảnh / video, tìm theo tên)
+- [Tải bản 2.2.0](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.2.0)
+
+### 2.1.3 — Tạm dừng rồi tải tiếp (2026-12-08)
 - Bấm Tạm dừng rồi Tiếp tục: file đang tải dở được tải TIẾP từ chỗ đã dừng, không còn tải lại từ đầu (rất có lợi với file nén .zip/.rar, video lớn hàng chục GB)
 - Sửa lỗi app đứng “Đang tải…” rất lâu (hộp chọn thư mục Drive, đọc thông tin link) trên máy có mạng IPv6 lỗi — giờ kết nối gần như tức thì
 - Tắt app hoặc mất mạng giữa chừng cũng tải tiếp được khi mở lại
 - File lớn (từ 256 MB) nằm trong thư mục cũng được tải tiếp như vậy
 - Khi Google đang giới hạn lượt gọi, app tự chờ rồi thử lại thay vì báo lỗi
 - [Tải bản 2.1.3](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.1.3)
-
-### 2.1.2 — Đăng nhập không bị nghẽn (2026-12-08)
-- Khi Google báo “quá giới hạn đăng nhập” (lỗi 403), bấm “Đăng nhập bằng cổng riêng của app” để vào ngay
-- Sửa lỗi ở mục Quản lý Drive (báo lỗi khi mở, tạo thư mục mới không chuyển vào)
-- Tải lên: 2 file giống hệt nhau trong cùng một lượt không còn báo lỗi — app tự bỏ qua file trùng
-- Giao diện tiếng Anh dịch đầy đủ hơn, kể cả các hộp thoại
-- [Tải bản 2.1.2](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.1.2)
 
 ## Cài đặt
 - **Mac**: mở file .dmg, kéo app vào Applications. Lần đầu: Cài đặt hệ thống → Quyền riêng tư & Bảo mật → *Vẫn mở*.
