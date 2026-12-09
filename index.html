@@ -1,52 +1,337 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-l="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Download Driver AI — download from and upload to Google Drive &amp; Google Photos</title>
-<meta name="description" content="Download Driver AI is a desktop app for macOS and Windows that downloads folders from Google Drive and Google Photos, and uploads files from your computer to your own Google Drive and Google Photos without duplicates.">
-<link rel="stylesheet" href="site.css">
+<meta name="description" content="Download Driver AI is a desktop app for macOS and Windows (plus Android) that downloads whole folders from Google Drive, exports the photos your clients hearted in Google Photos, and uploads files to your own Google Drive and Google Photos without duplicates.">
+<meta property="og:title" content="Download Driver AI">
+<meta property="og:description" content="Download whole Google Drive folders and the photos your clients hearted in Google Photos — Mac, Windows, Android.">
+<meta property="og:image" content="https://thainguyen-dr.github.io/download-driver-ai-releases/shots/grid-en.webp">
+<meta name="theme-color" content="#0b0d14">
+<link rel="icon" href="icon.png">
+<script>
+  (function () {
+    var l = null;
+    try { l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('ddai_site_lang'); } catch (e) {}
+    if (!l && location.hash === '#vi') l = 'vi';
+    if (!l) l = /^vi\b/i.test(navigator.language || '') ? 'vi' : 'en';
+    document.documentElement.setAttribute('data-l', l === 'vi' ? 'vi' : 'en');
+    document.documentElement.lang = l === 'vi' ? 'vi' : 'en';
+  })();
+</script>
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<header class="top"><a class="brand" href="./"><img src="icon.png" alt="">Download Driver AI</a>
-  <nav><a href="./" class="on">Home</a><a href="privacy.html">Privacy</a><a href="https://github.com/Thainguyen-dr/download-driver-ai-releases/blob/main/TERMS.md">Terms</a><a href="#vi">Tiếng Việt</a></nav></header>
 
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="./"><img src="icon.png" alt="">Download Driver AI</a>
+    <nav class="links">
+      <a href="#features"><span class="vi">Tính năng</span><span class="en">Features</span></a>
+      <a href="#guide"><span class="vi">Hướng dẫn</span><span class="en">How to use</span></a>
+      <a href="#pricing"><span class="vi">Bảng giá</span><span class="en">Pricing</span></a>
+      <a href="privacy.html"><span class="vi">Quyền riêng tư</span><span class="en">Privacy</span></a>
+      <a href="https://github.com/Thainguyen-dr/download-driver-ai-releases/blob/main/TERMS.md"><span class="vi">Điều khoản</span><span class="en">Terms</span></a>
+    </nav>
+    <div class="nav-r">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set="vi">VI</button><button type="button" data-set="en">EN</button>
+      </div>
+      <a class="btn sm" href="#download"><span class="vi">Tải app</span><span class="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
 <section class="hero">
-  <img class="logo" src="icon.png" alt="Download Driver AI icon">
-  <h1>Download Driver AI</h1>
-  <p class="sub">A desktop app for macOS and Windows that moves your photos, videos and documents between your computer and <b>your own</b> Google Drive and Google Photos — fast, without duplicates, and able to pause and resume.</p>
-  <p><a class="btn" href="https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/latest">Download for Mac / Windows</a></p>
-  <p class="small">Made by Do Quoc Thai Nguyen.</p>
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="wrap hero-in">
+    <div class="hero-txt reveal">
+      <div class="pill"><span class="dot"></span><span class="vi">Mới: thả tim &amp; ghi chú ảnh · bản <b class="ver">2.5.0</b></span><span class="en">New: heart &amp; note your photos · v<b class="ver">2.5.0</b></span></div>
+      <h1>
+        <span class="vi">Tải trọn thư mục Google Drive, lấy ảnh khách đã tim — <em>chỉ vài cú bấm</em>.</span>
+        <span class="en">Download whole Google Drive folders and the photos your clients hearted — <em>in a few clicks</em>.</span>
+      </h1>
+      <p class="lead">
+        <span class="vi">Ứng dụng cho Mac, Windows và Android dành cho thợ ảnh, studio và bất kỳ ai làm việc với nhiều ảnh: tải Drive tốc độ tối đa, xuất ảnh được thả tim trong Google Photos kèm file RAW gốc, tải lên không trùng và xem ảnh ngay trong app.</span>
+        <span class="en">A Mac, Windows and Android app for photographers, studios and anyone who works with lots of photos: download Drive folders at full speed, export hearted Google Photos with their original RAW files, upload without duplicates and view photos right in the app.</span>
+      </p>
+      <div class="cta" id="download">
+        <a class="btn big" data-dl="mac" href="https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/latest">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.37 1.43c0 1.14-.5 2.27-1.18 3.08-.74.9-1.99 1.57-2.99 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.21-2.98.8-.94 2.14-1.64 3.25-1.68.03.13.05.28.05.43zm4.56 15.71c-.03.07-.46 1.58-1.52 3.12-.94 1.34-1.94 2.71-3.43 2.71-1.52 0-1.9-.88-3.63-.88-1.7 0-2.3.91-3.67.91-1.38 0-2.33-1.26-3.43-2.8C3.97 18.38 2.93 15.57 2.93 12.92c0-4.28 2.8-6.55 5.55-6.55 1.45 0 2.68.95 3.6.95.87 0 2.22-1.01 3.9-1.01.61 0 2.89.06 4.37 2.19-.13.09-2.38 1.37-2.38 4.19 0 3.26 2.85 4.42 2.96 4.45z"/></svg>
+          <span><small class="vi">Tải cho</small><small class="en">Download for</small>macOS</span></a>
+        <a class="btn big alt" data-dl="win" href="https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/latest">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M3 5.5l7.5-1v7H3zM11.5 4.3L21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
+          <span><small class="vi">Tải cho</small><small class="en">Download for</small>Windows</span></a>
+        <a class="btn big alt" data-dl="android" href="https://github.com/Thainguyen-dr/download-driver-ai-releases/releases">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M7 9.5a5 5 0 0 1 10 0zM7 10.5h10v7a1 1 0 0 1-1 1h-1v2.5a1 1 0 0 1-2 0v-2.5h-2v2.5a1 1 0 0 1-2 0v-2.5H8a1 1 0 0 1-1-1zM4.5 11a1 1 0 0 1 2 0v5a1 1 0 0 1-2 0zm13 0a1 1 0 0 1 2 0v5a1 1 0 0 1-2 0z"/><path d="M8.6 3.2l1.2 2M15.4 3.2l-1.2 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+          <span><small class="vi">Tải cho</small><small class="en">Download for</small>Android</span></a>
+      </div>
+      <p class="fine">
+        <span class="vi">Tải về miễn phí · Mac (Apple chip &amp; Intel), Windows 10/11, Android 10+ · <a href="#install">Cách cài</a></span>
+        <span class="en">Free to download · Mac (Apple silicon &amp; Intel), Windows 10/11, Android 10+ · <a href="#install">How to install</a></span>
+      </p>
+    </div>
+    <div class="hero-art reveal">
+      <div class="win">
+        <div class="win-bar"><i></i><i></i><i></i><span>Download Driver AI</span></div>
+        <img class="shot zoomable" data-shot="grid" src="shots/grid-en.webp" width="1400" height="1549" alt="Download Driver AI — Google Drive photo grid with hearts">
+      </div>
+      <div class="phone">
+        <img class="zoomable" src="shots/mview.webp" width="780" height="1688" alt="Android app — photo viewer with heart and note">
+      </div>
+    </div>
+  </div>
 </section>
 
-<main class="doc">
-<h2>What the app does</h2>
-<div class="grid">
-  <div class="card"><h3>⬇ Download from Google Drive</h3><p>Paste one or many Google Drive folder links and download everything with the original folder structure, at full speed.</p></div>
-  <div class="card"><h3>❤ Export from Google Photos</h3><p>Save the photos a client marked with a heart in a shared Google Photos album, and find their matching RAW files on your computer.</p></div>
-  <div class="card"><h3>⬆ Upload to Google Drive <span class="pro">Premium</span></h3><p>Upload folders from your computer to the Drive folder you choose. Files already in that folder (or anywhere in your Drive, if you choose) are skipped by comparing size and checksum. Same name but different content? The app asks: overwrite, skip or keep both.</p></div>
-  <div class="card"><h3>⏸ Pause and resume <span class="pro">Premium</span></h3><p>Pause at any time; resume continues the current file from where it stopped, even after restarting the computer or losing the connection.</p></div>
-  <div class="card"><h3>🖼 Upload to Google Photos <span class="pro">Premium</span></h3><p>Upload photos and videos to your Google Photos library and into albums you name, without uploading the same photo twice.</p></div>
-  <div class="card"><h3>📁 Manage Drive &amp; albums <span class="pro">Premium</span></h3><p>Browse, rename, move and clean up files and duplicates in your Drive; review your Google Photos albums and delete the ones you no longer need.</p></div>
-  <div class="card"><h3>🤖 Assistant <span class="pro">Premium</span></h3><p>Suggests a destination folder and how to organize uploads (by date or by type), and asks before uploading new files copied into a watched folder. Runs entirely on your computer.</p></div>
-</div>
+<!-- ============ ĐIỂM MẠNH ============ -->
+<section class="strip">
+  <div class="wrap strip-in">
+    <div><b>📁</b><span class="vi">Giữ nguyên cấu trúc thư mục, không sót file</span><span class="en">Keeps the folder structure, never misses a file</span></div>
+    <div><b>⚡</b><span class="vi">Tốc độ tối đa, nhiều link cùng lúc</span><span class="en">Full speed, many links at once</span></div>
+    <div><b>🔁</b><span class="vi">Mất mạng, tắt máy vẫn tải tiếp được</span><span class="en">Resumes after a lost connection or restart</span></div>
+    <div><b>🔒</b><span class="vi">Chạy trên máy bạn — dữ liệu không qua máy chủ nào</span><span class="en">Runs on your computer — your data never passes through our servers</span></div>
+  </div>
+</section>
 
-<h2>How the app uses your Google data</h2>
-<p>The app runs on your computer and connects directly to Google. It asks for permission to your Google Drive and Google Photos only so that it can upload, organize and avoid duplicates <b>when you ask it to</b>. Your Google data is never sent to the developer or any third party. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
-<p class="lu">Download Driver AI's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<!-- ============ TÍNH NĂNG ============ -->
+<section class="sec" id="features">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="vi">Tính năng</span><span class="en">Features</span></p>
+      <h2><span class="vi">Mọi việc với ảnh trên Google, gom vào một app</span><span class="en">Everything you do with photos on Google, in one app</span></h2>
+    </div>
+    <div class="feats">
+      <article class="feat reveal"><div class="ic c1">⬇</div>
+        <h3><span class="vi">Tải thư mục Google Drive</span><span class="en">Download Google Drive folders</span></h3>
+        <p><span class="vi">Dán một hay nhiều link, app tải hết về máy đúng cấu trúc thư mục, bỏ qua file đã có sẵn.</span><span class="en">Paste one or many links; the app downloads everything with the original folder structure and skips files you already have.</span></p></article>
+      <article class="feat reveal"><div class="ic c2">❤</div>
+        <h3><span class="vi">Ảnh đã tim trên Google Photos</span><span class="en">Hearted Google Photos</span></h3>
+        <p><span class="vi">Quét album chia sẻ, lọc ảnh theo người đã tim, tải ảnh gốc và xuất danh sách cho Lightroom.</span><span class="en">Scan a shared album, filter by who hearted each photo, download originals and export a list for Lightroom.</span></p></article>
+      <article class="feat reveal"><div class="ic c3">🤖</div>
+        <h3><span class="vi">AI tìm file RAW gốc</span><span class="en">AI finds the original RAW</span></h3>
+        <p><span class="vi">Tự tìm RAW (ARW, CR3, NEF, DNG…) khớp với ảnh khách chọn — kể cả khi đã đổi tên — và copy sẵn cho bạn.</span><span class="en">Finds the RAW files (ARW, CR3, NEF, DNG…) that match the photos a client picked — even renamed ones — and copies them for you.</span></p></article>
+      <article class="feat reveal"><div class="ic c4">🖼</div>
+        <h3><span class="vi">Xem ảnh, thả tim &amp; ghi chú</span><span class="en">View, heart &amp; note photos</span> <span class="tag new">2.5</span></h3>
+        <p><span class="vi">Xem ảnh và phát video Drive ngay trong app, thả ♡ và ghi chú từng ảnh, đồng bộ giữa máy tính và điện thoại.</span><span class="en">View photos and play Drive videos in the app, heart ♡ and add notes to each photo, synced between computer and phone.</span></p></article>
+      <article class="feat reveal"><div class="ic c5">⬆</div>
+        <h3><span class="vi">Tải lên không trùng</span><span class="en">Upload without duplicates</span> <span class="tag">Premium</span></h3>
+        <p><span class="vi">Tải thư mục lên Drive hoặc Google Photos; file đã có được bỏ qua, trùng tên khác nội dung thì app hỏi bạn.</span><span class="en">Upload folders to Drive or Google Photos; existing files are skipped, and the app asks when a name matches but the content differs.</span></p></article>
+      <article class="feat reveal"><div class="ic c6">🗂</div>
+        <h3><span class="vi">Quản lý Drive &amp; album</span><span class="en">Manage Drive &amp; albums</span> <span class="tag">Premium</span></h3>
+        <p><span class="vi">Đổi tên, di chuyển, tìm file trùng trên Drive; dọn hàng loạt album Google Photos của bạn hoặc người khác chia sẻ.</span><span class="en">Rename, move and find duplicates on Drive; clean up your Google Photos albums and the ones shared with you in bulk.</span></p></article>
+    </div>
+  </div>
+</section>
 
-<h2>Pricing</h2>
-<p>Downloading is free. Premium (upload features, no ads) is 24,500 VND/month or 199,500 VND/year, with a free 7-day trial.</p>
+<!-- ============ HƯỚNG DẪN ============ -->
+<section class="sec alt" id="guide">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="vi">Hướng dẫn sử dụng</span><span class="en">How to use</span></p>
+      <h2><span class="vi">Mỗi việc chỉ vài bước</span><span class="en">A few steps for each task</span></h2>
+      <p class="sub"><span class="vi">Chọn việc bạn muốn làm để xem hình và các bước.</span><span class="en">Pick a task to see the screen and the steps.</span></p>
+    </div>
+    <div class="tabs reveal" role="tablist">
+      <button type="button" role="tab" data-t="drive" class="on"><span class="vi">☁ Tải Google Drive</span><span class="en">☁ Download Drive</span></button>
+      <button type="button" role="tab" data-t="hearts"><span class="vi">❤ Ảnh đã tim</span><span class="en">❤ Hearted photos</span></button>
+      <button type="button" role="tab" data-t="viewer"><span class="vi">🖼 Xem &amp; thả tim</span><span class="en">🖼 View &amp; heart</span></button>
+      <button type="button" role="tab" data-t="upload"><span class="vi">⬆ Tải lên</span><span class="en">⬆ Upload</span></button>
+      <button type="button" role="tab" data-t="albums"><span class="vi">📚 Album Photos</span><span class="en">📚 Photos albums</span></button>
+      <button type="button" role="tab" data-t="phone"><span class="vi">📱 Điện thoại</span><span class="en">📱 Phone</span></button>
+    </div>
 
-<h2>Support</h2>
-<p>Use the 💬 Feedback button in the app or open an issue on <a href="https://github.com/Thainguyen-dr/download-driver-ai-releases/issues">GitHub</a>.</p>
+    <div class="panel on" data-p="drive">
+      <figure class="pshot"><img class="shot zoomable" data-shot="drive" loading="lazy" src="shots/drive-en.webp" width="1400" height="1735" alt="Downloading a Google Drive folder"></figure>
+      <ol class="steps">
+        <li><b><span class="vi">Kết nối Google Drive</span><span class="en">Connect Google Drive</span></b><span class="vi">Lần đầu, bấm <i>Kết nối Google Drive</i> ở góc trên, đăng nhập Google và bấm <i>Cho phép</i>. Chỉ làm một lần.</span><span class="en">The first time, click <i>Connect Google Drive</i> at the top, sign in to Google and click <i>Allow</i>. You only do this once.</span></li>
+        <li><b><span class="vi">Dán link</span><span class="en">Paste the link</span></b><span class="vi">Bấm <i>Dán</i> để dán link thư mục hoặc file Drive. Dán nhiều link được, mỗi link một dòng.</span><span class="en">Click <i>Paste</i> to paste a Drive folder or file link. You can paste several links, one per line.</span></li>
+        <li><b><span class="vi">Chọn nơi lưu &amp; tốc độ</span><span class="en">Choose where &amp; how fast</span></b><span class="vi">Ở <i>Lưu vào</i> chọn thư mục hoặc ổ cứng ngoài; chọn tốc độ <i>Tối đa ⚡</i> để nhanh nhất.</span><span class="en">Under <i>Save to</i>, pick a folder or external drive; choose <i>Maximum ⚡</i> for the best speed.</span></li>
+        <li><b><span class="vi">Thêm &amp; tải</span><span class="en">Add &amp; download</span></b><span class="vi">Theo dõi tốc độ, số file và thời gian còn lại. Đang tải vẫn dán thêm link được; <i>Tạm dừng</i> / <i>Tiếp tục</i> bất cứ lúc nào.</span><span class="en">Watch the speed, file count and time left. Add more links while downloading; <i>Pause</i> / <i>Resume</i> at any time.</span></li>
+      </ol>
+    </div>
 
-<hr id="vi">
-<h2>Download Driver AI (Tiếng Việt)</h2>
-<p>Ứng dụng máy tính (Mac &amp; Windows) giúp <b>tải về</b> thư mục từ Google Drive / Google Photos và <b>tải lên</b> ảnh, video, tài liệu từ máy tính lên Google Drive / Google Photos của chính bạn — lọc file trùng, hỏi trước khi ghi đè, dừng/tiếp tục bất cứ lúc nào, quản lý file Drive và album Google Photos.</p>
-<p>App chạy trên máy bạn và kết nối thẳng với Google; dữ liệu Google của bạn không bao giờ gửi về tác giả. Xem <a href="privacy.html#vi">Chính sách quyền riêng tư</a> · <a href="https://github.com/Thainguyen-dr/download-driver-ai-releases/blob/main/TERMS.md">Điều khoản sử dụng</a>.</p>
-<p>Tải về miễn phí. Premium (tính năng tải lên, không quảng cáo): 24.500đ/tháng hoặc 199.500đ/năm, dùng thử miễn phí 7 ngày.</p>
+    <div class="panel" data-p="hearts">
+      <figure class="pshot"><img class="shot zoomable" data-shot="hearts" loading="lazy" src="shots/hearts-en.webp" width="1400" height="1549" alt="Hearted photos found in a Google Photos album"></figure>
+      <ol class="steps">
+        <li><b><span class="vi">Dán link album</span><span class="en">Paste the album link</span></b><span class="vi">Mở tab <i>📷 Google Photos</i>, dán link album chia sẻ rồi bấm <i>❤ Quét ảnh đã tim</i>.</span><span class="en">Open the <i>📷 Google Photos</i> tab, paste the shared album link and click <i>❤ Scan hearted photos</i>.</span></li>
+        <li><b><span class="vi">Lọc ảnh</span><span class="en">Filter</span></b><span class="vi">Chọn ảnh của từng người đã tim, chỉ ảnh mới tim, hoặc tim trong 24 giờ qua. Bỏ chọn ảnh không cần.</span><span class="en">Pick the photos hearted by each person, only new hearts, or hearts from the last 24 hours. Untick what you don't need.</span></li>
+        <li><b><span class="vi">Bật AI tìm RAW (tuỳ chọn)</span><span class="en">Turn on AI RAW finder (optional)</span></b><span class="vi">App tìm RAW gốc trên máy và ổ đang cắm, xác nhận đúng tấm bằng giờ chụp, rồi copy vào thư mục con.</span><span class="en">The app finds the original RAW files on your computer and connected drives, confirms each match by capture time, and copies them to a sub-folder.</span></li>
+        <li><b><span class="vi">Xuất ảnh đã chọn</span><span class="en">Export</span></b><span class="vi">Ảnh gốc được tải về kèm file danh sách (.csv, .txt) và chuỗi tên dán thẳng vào ô tìm kiếm Lightroom.</span><span class="en">Originals are downloaded with a list (.csv, .txt) and a name string you can paste straight into Lightroom's search.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel" data-p="viewer">
+      <figure class="pshot"><img class="shot zoomable" data-shot="viewer" loading="lazy" src="shots/viewer-en.webp" width="1400" height="973" alt="Photo viewer with heart and note"></figure>
+      <ol class="steps">
+        <li><b><span class="vi">Mở Quản lý Drive</span><span class="en">Open Manage Drive</span></b><span class="vi">Vào tab <i>Tải lên Drive/Photos</i> → <i>📁 Quản lý Drive</i>, mở thư mục và bấm <i>Xem ảnh</i> để xem dạng lưới.</span><span class="en">Go to <i>Upload to Drive/Photos</i> → <i>📁 Manage Drive</i>, open a folder and click <i>View photos</i> for the grid view.</span></li>
+        <li><b><span class="vi">Xem ảnh to, phát video</span><span class="en">View big, play videos</span></b><span class="vi">Bấm đúp vào ảnh. Dùng phím ← → để chuyển ảnh; video lớn vài GB vẫn phát ngay.</span><span class="en">Double-click a photo. Use ← → to move between photos; even multi-GB videos start right away.</span></li>
+        <li><b><span class="vi">Thả tim &amp; ghi chú</span><span class="en">Heart &amp; note</span></b><span class="vi">Bấm ♡ (phím <kbd>H</kbd>) để thả tim, gõ ghi chú vào ô bên dưới (phím <kbd>N</kbd>) — app tự lưu.</span><span class="en">Click ♡ (key <kbd>H</kbd>) to heart a photo and type a note below it (key <kbd>N</kbd>) — saved automatically.</span></li>
+        <li><b><span class="vi">Lọc &amp; tải hết</span><span class="en">Filter &amp; download all</span></b><span class="vi">Bấm <i>❤ Đã tim</i> để chỉ hiện ảnh đã tim/có ghi chú, rồi <i>Tải tất cả về máy</i>.</span><span class="en">Click <i>❤ Hearted</i> to show only hearted/noted photos, then <i>Download all</i>.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel" data-p="upload">
+      <figure class="pshot"><img class="shot zoomable" data-shot="upload" loading="lazy" src="shots/upload-en.webp" width="1400" height="2013" alt="Uploading folders to Google Drive without duplicates"></figure>
+      <ol class="steps">
+        <li><b><span class="vi">Đăng nhập Google</span><span class="en">Sign in with Google</span></b><span class="vi">Mở tab <i>Tải lên Drive/Photos</i> và đăng nhập tài khoản Google của bạn.</span><span class="en">Open the <i>Upload to Drive/Photos</i> tab and sign in with your Google account.</span></li>
+        <li><b><span class="vi">Chọn file &amp; nơi đến</span><span class="en">Pick files &amp; destination</span></b><span class="vi">Chọn thư mục/file trên máy, chọn Google Drive hoặc Google Photos và thư mục đích.</span><span class="en">Pick folders/files on your computer, choose Google Drive or Google Photos and the destination folder.</span></li>
+        <li><b><span class="vi">Chọn cách lọc trùng</span><span class="en">Choose duplicate handling</span></b><span class="vi">Lọc trùng trong thư mục đích hoặc toàn bộ Drive; trùng tên khác nội dung: hỏi, ghi đè, bỏ qua hay giữ cả 2.</span><span class="en">Skip duplicates in the destination or across your whole Drive; same name, different content: ask, overwrite, skip or keep both.</span></li>
+        <li><b><span class="vi">Bắt đầu tải lên</span><span class="en">Start uploading</span></b><span class="vi">Theo dõi tiến độ; xong bấm <i>Sao chép link</i> hoặc <i>Chia sẻ</i> để gửi cho khách.</span><span class="en">Follow the progress; when done, click <i>Copy link</i> or <i>Share</i> to send it to your client.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel" data-p="albums">
+      <figure class="pshot"><img class="shot zoomable" data-shot="albums" loading="lazy" src="shots/albums-en.webp" width="1400" height="1549" alt="Managing Google Photos albums"></figure>
+      <ol class="steps">
+        <li><b><span class="vi">Mở danh sách album</span><span class="en">Open your albums</span></b><span class="vi">Vào <i>🖼 Album Google Photos</i>, bấm <i>Tải lại danh sách</i>.</span><span class="en">Go to <i>🖼 Google Photos albums</i> and click <i>Reload list</i>.</span></li>
+        <li><b><span class="vi">Lọc album</span><span class="en">Filter</span></b><span class="vi">🟢 Album của tôi hay 🟠 của người khác chia sẻ, hoặc gõ tên để tìm.</span><span class="en">🟢 Your albums or 🟠 ones shared with you, or type a name to search.</span></li>
+        <li><b><span class="vi">Dọn hàng loạt</span><span class="en">Clean up in bulk</span></b><span class="vi">Chọn nhiều album rồi <i>Xoá</i> album của bạn hoặc <i>Rời</i> album người khác. Ảnh trong thư viện vẫn giữ nguyên.</span><span class="en">Select several albums, then <i>Delete</i> yours or <i>Leave</i> others'. Photos in your library stay untouched.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel" data-p="phone">
+      <figure class="pshot phones">
+        <div class="phone sm"><img class="zoomable" loading="lazy" src="shots/mlist.webp" width="780" height="1688" alt="Android — My Drive with hearts and notes"></div>
+        <div class="phone sm"><img class="zoomable" loading="lazy" src="shots/mview.webp" width="780" height="1688" alt="Android — photo viewer"></div>
+      </figure>
+      <ol class="steps">
+        <li><b><span class="vi">Cài app Android</span><span class="en">Install the Android app</span></b><span class="vi">Tải file <code>.apk</code> ở nút <i>Tải cho Android</i>, mở file và bấm <i>Cài đặt</i>.</span><span class="en">Get the <code>.apk</code> from <i>Download for Android</i>, open it and tap <i>Install</i>.</span></li>
+        <li><b><span class="vi">Dán link Drive / Photos</span><span class="en">Paste a Drive / Photos link</span></b><span class="vi">Tải thư mục Drive hoặc ảnh đã tim về Thư viện ảnh hay thư mục Tải về của máy. Chia sẻ link từ app Drive vào app cũng được.</span><span class="en">Download a Drive folder or hearted photos to your Gallery or Downloads. You can also share a link from the Drive app into it.</span></li>
+        <li><b><span class="vi">Drive của tôi</span><span class="en">My Drive</span></b><span class="vi">Đăng nhập Google để xem ảnh, phát video, thả tim và ghi chú — đồng bộ với bản máy tính.</span><span class="en">Sign in with Google to view photos, play videos, heart and add notes — synced with the desktop app.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CÀI ĐẶT ============ -->
+<section class="sec" id="install">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="vi">Cài đặt</span><span class="en">Install</span></p>
+      <h2><span class="vi">Cài trong một phút</span><span class="en">Up and running in a minute</span></h2>
+    </div>
+    <div class="inst">
+      <div class="icard reveal"><h3>💻 macOS</h3>
+        <ol><li><span class="vi">Tải file <code>macOS.zip</code>, mở ra và mở file <code>.dmg</code> đúng loại máy (Apple chip hoặc Intel).</span><span class="en">Download <code>macOS.zip</code>, open it and open the <code>.dmg</code> for your Mac (Apple silicon or Intel).</span></li>
+          <li><span class="vi">Kéo app vào thư mục <i>Applications</i>.</span><span class="en">Drag the app into <i>Applications</i>.</span></li>
+          <li><span class="vi">Lần đầu Mac chặn: chuột phải vào app → <i>Mở</i>, hoặc Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → <i>Vẫn mở</i>.</span><span class="en">If macOS blocks it the first time: right-click the app → <i>Open</i>, or System Settings → Privacy &amp; Security → <i>Open Anyway</i>.</span></li></ol></div>
+      <div class="icard reveal"><h3>⊞ Windows</h3>
+        <ol><li><span class="vi">Tải file <code>Windows.zip</code> và <b>giải nén</b>.</span><span class="en">Download <code>Windows.zip</code> and <b>extract</b> it.</span></li>
+          <li><span class="vi">Bấm đúp <code>DownloadDriverAI.exe</code>.</span><span class="en">Double-click <code>DownloadDriverAI.exe</code>.</span></li>
+          <li><span class="vi">Nếu thấy “Windows protected your PC”: bấm <i>Thông tin thêm</i> → <i>Vẫn chạy</i>.</span><span class="en">If you see “Windows protected your PC”: click <i>More info</i> → <i>Run anyway</i>.</span></li></ol></div>
+      <div class="icard reveal"><h3>🤖 Android</h3>
+        <ol><li><span class="vi">Tải file <code>.apk</code> về điện thoại hoặc máy tính bảng (Android 10 trở lên).</span><span class="en">Download the <code>.apk</code> on your phone or tablet (Android 10 or later).</span></li>
+          <li><span class="vi">Mở file; nếu được hỏi, cho phép <i>Cài ứng dụng không rõ nguồn</i>.</span><span class="en">Open it; if asked, allow <i>Install unknown apps</i>.</span></li>
+          <li><span class="vi">Bấm <i>Cài đặt</i> (đã có bản cũ thì <i>Cập nhật</i> — giữ nguyên dữ liệu).</span><span class="en">Tap <i>Install</i> (or <i>Update</i> — your data is kept).</span></li></ol></div>
+    </div>
+    <p class="note reveal"><span class="vi">🔄 Đã cài rồi? App tự báo khi có bản mới — bấm <i>Cập nhật ngay</i>.</span><span class="en">🔄 Already installed? The app tells you when a new version is out — click <i>Update now</i>.</span></p>
+  </div>
+</section>
+
+<!-- ============ BẢNG GIÁ ============ -->
+<section class="sec alt" id="pricing">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="vi">Bảng giá</span><span class="en">Pricing</span></p>
+      <h2><span class="vi">Tải về miễn phí. Nâng cấp khi cần tải lên.</span><span class="en">Downloading is free. Upgrade when you need uploads.</span></h2>
+    </div>
+    <div class="plans">
+      <div class="plan reveal">
+        <h3><span class="vi">Miễn phí</span><span class="en">Free</span></h3>
+        <div class="price">0đ</div>
+        <ul>
+          <li><span class="vi">Tải thư mục Google Drive tốc độ tối đa</span><span class="en">Download Google Drive folders at full speed</span></li>
+          <li><span class="vi">Xuất ảnh đã tim trong Google Photos</span><span class="en">Export hearted Google Photos</span></li>
+          <li><span class="vi">AI tìm file RAW gốc</span><span class="en">AI RAW finder</span></li>
+          <li><span class="vi">App Android</span><span class="en">Android app</span></li>
+        </ul>
+        <a class="btn ghost" href="#download"><span class="vi">Tải app</span><span class="en">Download</span></a>
+      </div>
+      <div class="plan pro reveal">
+        <div class="ribbon"><span class="vi">Dùng thử 7 ngày</span><span class="en">7-day free trial</span></div>
+        <h3>Premium</h3>
+        <div class="price">24.500đ<small><span class="vi">/tháng</span><span class="en">/month</span></small></div>
+        <p class="alt-price"><span class="vi">hoặc 199.500đ/năm</span><span class="en">or 199,500 VND/year</span></p>
+        <ul>
+          <li><span class="vi">Mọi thứ của bản miễn phí, <b>không quảng cáo</b></span><span class="en">Everything in Free, <b>no ads</b></span></li>
+          <li><span class="vi">Tải lên Drive &amp; Google Photos không trùng</span><span class="en">Upload to Drive &amp; Google Photos without duplicates</span></li>
+          <li><span class="vi">Tạm dừng / tiếp tục, theo dõi thư mục tự tải lên</span><span class="en">Pause / resume, watched folders</span></li>
+          <li><span class="vi">Quản lý Drive: xem ảnh, video, thả tim, ghi chú</span><span class="en">Manage Drive: photos, videos, hearts, notes</span></li>
+          <li><span class="vi">Dọn album Google Photos, trợ lý AI</span><span class="en">Google Photos album cleanup, AI assistant</span></li>
+        </ul>
+        <a class="btn" href="#download"><span class="vi">Dùng thử miễn phí</span><span class="en">Start free trial</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUYỀN RIÊNG TƯ ============ -->
+<section class="sec" id="data">
+  <div class="wrap narrow">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="vi">Dữ liệu của bạn</span><span class="en">Your data</span></p>
+      <h2><span class="vi">App dùng dữ liệu Google của bạn thế nào</span><span class="en">How the app uses your Google data</span></h2>
+    </div>
+    <div class="privacy reveal">
+      <p><span class="vi">App chạy trên máy của bạn và kết nối thẳng tới Google. App chỉ xin quyền Google Drive và Google Photos để tải về, tải lên, sắp xếp và lọc file trùng <b>khi bạn yêu cầu</b>. Dữ liệu Google của bạn không bao giờ gửi về tác giả hay bên thứ ba nào. Tim và ghi chú được lưu ngay trên file Drive của bạn.</span>
+         <span class="en">The app runs on your computer and connects directly to Google. It asks for access to your Google Drive and Google Photos only to download, upload, organize and skip duplicates <b>when you ask it to</b>. Your Google data is never sent to the developer or any third party. Hearts and notes are stored on your own Drive files.</span></p>
+      <p class="lu">Download Driver AI's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+      <p><a class="more" href="privacy.html"><span class="vi">Đọc Chính sách quyền riêng tư →</span><span class="en">Read the Privacy Policy →</span></a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HỎI ĐÁP ============ -->
+<section class="sec alt" id="faq">
+  <div class="wrap narrow">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="vi">Hỏi đáp</span><span class="en">FAQ</span></p>
+      <h2><span class="vi">Câu hỏi thường gặp</span><span class="en">Frequently asked questions</span></h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary><span class="vi">App có an toàn với tài khoản Google của tôi không?</span><span class="en">Is the app safe for my Google account?</span></summary>
+        <p><span class="vi">Có. Bạn đăng nhập trên trang của Google, app không thấy mật khẩu. Mọi việc chạy trên máy bạn; bạn có thể gỡ quyền bất cứ lúc nào ở myaccount.google.com → Bảo mật → Ứng dụng bên thứ ba.</span><span class="en">Yes. You sign in on Google's own page and the app never sees your password. Everything runs on your computer; you can remove access at any time at myaccount.google.com → Security → Third-party apps.</span></p></details>
+      <details><summary><span class="vi">Mac báo “không thể mở” app?</span><span class="en">macOS says the app can't be opened?</span></summary>
+        <p><span class="vi">Chuột phải vào app → <i>Mở</i> → <i>Mở</i>. Hoặc Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật → <i>Vẫn mở</i>.</span><span class="en">Right-click the app → <i>Open</i> → <i>Open</i>. Or System Settings → Privacy &amp; Security → <i>Open Anyway</i>.</span></p></details>
+      <details><summary><span class="vi">Tải chậm thì làm sao?</span><span class="en">Downloads are slow?</span></summary>
+        <p><span class="vi">Chọn tốc độ <i>Tối đa ⚡</i> và cắm dây mạng nếu được. File quá nhiều người tải có thể bị Google giới hạn tạm thời — thử lại sau vài giờ.</span><span class="en">Choose <i>Maximum ⚡</i> and use a wired connection if you can. Files downloaded by many people may be temporarily limited by Google — try again in a few hours.</span></p></details>
+      <details><summary><span class="vi">Không thấy ảnh đã tim?</span><span class="en">No hearted photos found?</span></summary>
+        <p><span class="vi">Kiểm tra link album đúng và tài khoản Google đăng nhập trong cửa sổ quét có quyền xem album đó.</span><span class="en">Check the album link and make sure the Google account signed in to the scan window can see that album.</span></p></details>
+      <details><summary><span class="vi">Tim và ghi chú lưu ở đâu?</span><span class="en">Where are hearts and notes stored?</span></summary>
+        <p><span class="vi">Trên chính file trong Drive của bạn (vùng riêng của app, người khác không thấy), nên máy tính và điện thoại thấy giống nhau. File người khác chia sẻ chỉ cho xem thì lưu trên máy đó.</span><span class="en">On the Drive file itself (in a private area only this app uses), so your computer and phone see the same thing. For view-only files shared with you, they are kept on that device.</span></p></details>
+      <details><summary><span class="vi">Gặp lỗi hoặc muốn góp ý?</span><span class="en">Found a bug or have feedback?</span></summary>
+        <p><span class="vi">Bấm nút 💬 trong app để gửi góp ý kèm ảnh chụp màn hình, hoặc mở issue trên <a href="https://github.com/Thainguyen-dr/download-driver-ai-releases/issues">GitHub</a>.</span><span class="en">Use the 💬 button in the app to send feedback with screenshots, or open an issue on <a href="https://github.com/Thainguyen-dr/download-driver-ai-releases/issues">GitHub</a>.</span></p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CUỐI TRANG ============ -->
+<section class="final">
+  <div class="wrap reveal">
+    <img src="icon.png" alt="" width="64" height="64">
+    <h2><span class="vi">Sẵn sàng tiết kiệm hàng giờ mỗi buổi chụp?</span><span class="en">Ready to save hours on every shoot?</span></h2>
+    <a class="btn big" href="#download"><span class="vi">Tải Download Driver AI</span><span class="en">Get Download Driver AI</span></a>
+  </div>
+</section>
 </main>
-<footer>© 2026 Do Quoc Thai Nguyen · Download Driver AI is not affiliated with Google. Google Drive and Google Photos are trademarks of Google LLC.</footer>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div><b>Download Driver AI</b> · <span class="vi">Tạo bởi</span><span class="en">Made by</span> Do Quoc Thai Nguyen<br>
+      <small>© 2026 Do Quoc Thai Nguyen. All rights reserved. Download Driver AI is not affiliated with Google. Google Drive and Google Photos are trademarks of Google LLC.</small></div>
+    <nav>
+      <a href="privacy.html"><span class="vi">Quyền riêng tư</span><span class="en">Privacy Policy</span></a>
+      <a href="https://github.com/Thainguyen-dr/download-driver-ai-releases/blob/main/TERMS.md"><span class="vi">Điều khoản sử dụng</span><span class="en">Terms of Use</span></a>
+      <a href="https://github.com/Thainguyen-dr/download-driver-ai-releases/releases"><span class="vi">Các phiên bản</span><span class="en">Releases</span></a>
+      <a href="https://github.com/Thainguyen-dr/download-driver-ai-releases/issues"><span class="vi">Hỗ trợ</span><span class="en">Support</span></a>
+    </nav>
+  </div>
+</footer>
+
+<div class="lb" id="lb" hidden><img alt=""><button type="button" aria-label="Close">✕</button></div>
+<script src="home.js"></script>
 </body>
 </html>
