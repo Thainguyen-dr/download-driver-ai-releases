@@ -4,7 +4,7 @@
 
 Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không sót file) · lấy ảnh được thả tim trong Google Photos · AI chạy trên máy tự tìm file RAW gốc.
 
-## ⬇️ Bản mới nhất: 2.6.0
+## ⬇️ Bản mới nhất: 2.6.1
 
 ⚖️ Trước khi tải và cài, vui lòng đọc **[Điều khoản sử dụng / Terms of Use](https://github.com/Thainguyen-dr/download-driver-ai-releases/blob/main/TERMS.md)**. Cài đặt, sử dụng hoặc cập nhật app nghĩa là bạn đồng ý với điều khoản này.
 
@@ -18,18 +18,18 @@ Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không 
 
 ## Các phiên bản
 
-### 🆕 2.6.0 — Ủng hộ thông minh hơn (2026-12-09)
+### 🆕 2.6.1 — Tải file lớn bền bỉ hơn (2026-12-09)
+- Mạng chập chờn khi tải file lớn: app tự kết nối lại và tải tiếp từ đúng chỗ đang dở, không bỏ cuộc giữa chừng
+- Mất mạng lâu: app tự chờ có mạng rồi tải tiếp — không cần bấm Thử lại
+- Nhật ký ghi rõ khi Google tạm bận
+- [Tải bản 2.6.1](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.6.1)
+
+### 2.6.0 — Ủng hộ thông minh hơn (2026-12-09)
 - Đã ủng hộ hoặc đã có Premium thì app không tự hiện bảng mã QR ủng hộ mỗi lần mở nữa
 - Mã QR ủng hộ ghi sẵn mã riêng của máy — tiền về là app tự nhận ra; có thêm nút “✓ Tôi đã ủng hộ”
 - Gói Premium vĩnh viễn hiện “♾ Vĩnh viễn”; gói quà tặng hiện “🎁 Quà tặng”
 - Chuẩn bị đăng nhập Google có hướng dẫn từng bước; sửa lỗi hiển thị nơi lưu ở màn hình Tải lên
 - [Tải bản 2.6.0](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.6.0)
-
-### 2.5.0 — Thả tim và ghi chú ảnh (2026-12-09)
-- Quản lý Drive: bấm ♡ để thả tim từng ảnh/video, hoặc ghi chú (vd: "chỉnh sáng, in 20×30") ngay khi xem ảnh to — phím tắt H và N
-- Nút "❤ Đã tim" lọc ra ảnh đã tim/có ghi chú, rồi "Tải tất cả về máy" một lần; xem được ảnh đã tim trên toàn Drive
-- Tim và ghi chú đồng bộ qua Drive giữa máy tính và điện thoại (file chỉ được xem thì lưu trên máy)
-- [Tải bản 2.5.0](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.5.0)
 
 ## Cài đặt
 - **Mac**: mở file .dmg, kéo app vào Applications. Lần đầu: Cài đặt hệ thống → Quyền riêng tư & Bảo mật → *Vẫn mở*.
