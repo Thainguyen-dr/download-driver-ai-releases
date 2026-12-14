@@ -4,7 +4,7 @@
 
 Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không sót file) · lấy ảnh được thả tim trong Google Photos · AI chạy trên máy tự tìm file RAW gốc.
 
-## ⬇️ Bản mới nhất: 2.6.4
+## ⬇️ Bản mới nhất: 2.6.5
 
 ⚖️ Trước khi tải và cài, vui lòng đọc **[Điều khoản sử dụng / Terms of Use](https://github.com/Thainguyen-dr/download-driver-ai-releases/blob/main/TERMS.md)**. Cài đặt, sử dụng hoặc cập nhật app nghĩa là bạn đồng ý với điều khoản này.
 
@@ -18,7 +18,12 @@ Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không 
 
 ## Các phiên bản
 
-### 🆕 2.6.4 — Tải video Facebook, TikTok (2026-12-14)
+### 🆕 2.6.5 — Tài khoản & story Facebook (2026-12-14)
+- Nút tài khoản hiện lại ở đầu trang: xem email, các máy đang đăng nhập, đăng xuất
+- Dán link story Facebook: app báo rõ là chưa tải được và chỉ cách lưu story của chính bạn
+- [Tải bản 2.6.5](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.6.5)
+
+### 2.6.4 — Tải video Facebook, TikTok (2026-12-14)
 - Mục mới “Tải video MXH”: dán link Facebook, TikTok (không logo) để tải video MP4/MOV hoặc âm thanh MP3/WAV
 - Tắt máy giữa chừng rồi mở lại: tải tiếp đúng chỗ, không phải tải lại từ đầu
 - Google đứng 0 B/s quá 90 giây: app tự nối lại, không cần bấm Tạm dừng/Tiếp tục
@@ -26,11 +31,6 @@ Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không 
 - Cửa sổ “Có file mới trong FINAL” kéo đi chỗ khác được; sửa biểu tượng và chữ bị lệch
 - Giao diện rõ hơn: mỗi mục một màu, nút đầu trang nổi bật và bấm có cảm giác như nút thật
 - [Tải bản 2.6.4](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.6.4)
-
-### 2.6.3 — Cài trên Windows dễ hơn (2026-12-09)
-- Bản Windows: giải nén ra là thấy ngay DownloadDriverAI.exe để mở app
-- Hướng dẫn cài đặt viết lại rõ từng bước; gói Mac gọn hơn (bỏ file thừa)
-- [Tải bản 2.6.3](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.6.3)
 
 ## Cài đặt
 - **Mac**: mở file .dmg, kéo app vào Applications. Lần đầu: Cài đặt hệ thống → Quyền riêng tư & Bảo mật → *Vẫn mở*.
