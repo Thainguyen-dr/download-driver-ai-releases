@@ -4,7 +4,7 @@
 
 Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không sót file) · lấy ảnh được thả tim trong Google Photos · AI chạy trên máy tự tìm file RAW gốc.
 
-## ⬇️ Bản mới nhất: 2.6.9
+## ⬇️ Bản mới nhất: 2.6.10
 
 ⚖️ Trước khi tải và cài, vui lòng đọc **[Điều khoản sử dụng / Terms of Use](https://github.com/Thainguyen-dr/download-driver-ai-releases/blob/main/TERMS.md)**. Cài đặt, sử dụng hoặc cập nhật app nghĩa là bạn đồng ý với điều khoản này.
 
@@ -18,16 +18,16 @@ Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không 
 
 ## Các phiên bản
 
-### 🆕 2.6.9 — Tải Drive không cần đăng nhập (2026-12-15)
+### 🆕 2.6.10 — Tải thư mục lớn ổn định hơn (2026-12-21)
+- Tải không cần đăng nhập: đã thử thư mục 5.000 file — tải đủ, không sót
+- Kiểm tra dung lượng nhanh gấp đôi và hiện tiến độ (vd. 2.025/5.000)
+- Sửa lỗi file rỗng (0 byte) trong link công khai bị báo lỗi
+- [Tải bản 2.6.10](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.6.10)
+
+### 2.6.9 — Tải Drive không cần đăng nhập (2026-12-15)
 - Link Drive công khai (“Bất kỳ ai có đường liên kết”) tải được ngay, KHÔNG cần đăng nhập Google — hết lỗi “Đã chặn quyền truy cập / 403”
 - Vẫn tải nhiều file cùng lúc, tạm dừng rồi tải tiếp, giữ nguyên thư mục; link riêng tư thì bấm “Kết nối Google Drive” như cũ
 - [Tải bản 2.6.9](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.6.9)
-
-### 2.6.8 — Sửa kết nối Drive trên Windows (2026-12-15)
-- Windows: sửa lỗi không kết nối được Google Drive (lần đăng nhập cũ bị treo giữ cổng) — app tự xử lý
-- Kết nối lại bị lỗi thì vẫn giữ kết nối cũ, bấm Tiếp tục là tải được, không phải đăng nhập lại
-- Windows: giao diện đồng bộ với bản Mac (ô link, menu ngôn ngữ, màu tối); trợ lý RAW tìm được thư mục theo tên
-- [Tải bản 2.6.8](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.6.8)
 
 ## Cài đặt
 - **Mac**: mở file .dmg, kéo app vào Applications. Lần đầu: Cài đặt hệ thống → Quyền riêng tư & Bảo mật → *Vẫn mở*.
