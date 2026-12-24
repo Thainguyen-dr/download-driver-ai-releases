@@ -4,7 +4,7 @@
 
 Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không sót file) · lấy ảnh được thả tim trong Google Photos · AI chạy trên máy tự tìm file RAW gốc.
 
-## ⬇️ Bản mới nhất: 2.6.12
+## ⬇️ Bản mới nhất: 2.6.13
 
 ⚖️ Trước khi tải và cài, vui lòng đọc **[Điều khoản sử dụng / Terms of Use](https://github.com/Thainguyen-dr/download-driver-ai-releases/blob/main/TERMS.md)**. Cài đặt, sử dụng hoặc cập nhật app nghĩa là bạn đồng ý với điều khoản này.
 
@@ -18,18 +18,15 @@ Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không 
 
 ## Các phiên bản
 
-### 🆕 2.6.12 — Tự tải tiếp khi Google giới hạn (2026-12-24)
+### 🆕 2.6.13 — Link Điều khoản ở chân trang (2026-12-24)
+- Thêm link “Điều khoản sử dụng” ở chân trang — bấm để xem lại điều khoản bất cứ lúc nào
+- [Tải bản 2.6.13](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.6.13)
+
+### 2.6.12 — Tự tải tiếp khi Google giới hạn (2026-12-24)
 - Tải không đăng nhập: khi Google tạm giới hạn (thư mục rất lớn), app không báo lỗi nữa mà tự chờ rồi tải tiếp các file còn lại
 - Hiện rõ giờ sẽ tự tải tiếp; phần đã tải dở được giữ, không tải lại từ đầu
 - Link một file lẻ bị giới hạn cũng tự chờ và tải tiếp
 - [Tải bản 2.6.12](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.6.12)
-
-### 2.6.11 — Tải cả file Google Docs không cần đăng nhập (2026-12-23)
-- Link công khai: tải được cả Google Docs/Sheets/Slides (lưu thành Word, Excel, PowerPoint — hoặc PDF nếu chọn trong Cài đặt), không cần đăng nhập
-- Thư mục nhiều file bắt đầu tải ngay, không phải chờ kiểm tra dung lượng
-- Sửa lỗi tên file có dấu “/” (vd. “Thứ 2 6/1”) bị tách nhầm thành thư mục
-- Google bận / xuất file chậm → app tự chờ và thử lại
-- [Tải bản 2.6.11](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.6.11)
 
 ## Cài đặt
 - **Mac**: mở file .dmg, kéo app vào Applications. Lần đầu: Cài đặt hệ thống → Quyền riêng tư & Bảo mật → *Vẫn mở*.
