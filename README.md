@@ -4,7 +4,7 @@
 
 Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không sót file) · lấy ảnh được thả tim trong Google Photos · AI chạy trên máy tự tìm file RAW gốc.
 
-## ⬇️ Bản mới nhất: 2.6.14
+## ⬇️ Bản mới nhất: 2.6.15
 
 ⚖️ Trước khi tải và cài, vui lòng đọc **[Điều khoản sử dụng / Terms of Use](https://github.com/Thainguyen-dr/download-driver-ai-releases/blob/main/TERMS.md)**. Cài đặt, sử dụng hoặc cập nhật app nghĩa là bạn đồng ý với điều khoản này.
 
@@ -18,15 +18,15 @@ Tải thư mục Google Drive tốc độ cao (giữ đúng cấu trúc, không 
 
 ## Các phiên bản
 
-### 🆕 2.6.14 — Sửa tự cập nhật trên Windows (2026-12-26)
+### 🆕 2.6.15 — Mở app trên Windows bấm được ngay (2026-12-26)
+- Windows: sửa lỗi mở app thấy giao diện nhưng bấm nút không chạy trong vài giây đến hơn một phút
+- [Tải bản 2.6.15](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.6.15)
+
+### 2.6.14 — Sửa tự cập nhật trên Windows (2026-12-26)
 - Windows: sửa lỗi bấm cập nhật thì app tắt mà không mở lại, vẫn là bản cũ
 - Windows: cập nhật được cả khi tên máy hoặc thư mục có dấu cách; không đụng tới file khác trong thư mục app
 - Nếu bản cũ không tự cập nhật được: tải file Windows mới, giải nén rồi mở (chỉ cần làm một lần)
 - [Tải bản 2.6.14](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.6.14)
-
-### 2.6.13 — Link Điều khoản ở chân trang (2026-12-24)
-- Thêm link “Điều khoản sử dụng” ở chân trang — bấm để xem lại điều khoản bất cứ lúc nào
-- [Tải bản 2.6.13](https://github.com/Thainguyen-dr/download-driver-ai-releases/releases/tag/v2.6.13)
 
 ## Cài đặt
 - **Mac**: mở file .dmg, kéo app vào Applications. Lần đầu: Cài đặt hệ thống → Quyền riêng tư & Bảo mật → *Vẫn mở*.
